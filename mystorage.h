@@ -5,7 +5,7 @@
 
 class MyStorage
 {
-private:
+private: //bbe
     Circle** arr;
     int volum;
     int count;
